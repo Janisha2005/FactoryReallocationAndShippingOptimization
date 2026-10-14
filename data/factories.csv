@@ -1,0 +1,6 @@
+Factory ID,Factory Name,Latitude,Longitude,Capacity
+F001,New York Simulation Facility,40.7128,-74.006,10000
+F002,Dallas Simulation Facility,32.7767,-96.797,10000
+F003,Los Angeles Simulation Facility,34.0522,-118.2437,10000
+F004,Chicago Simulation Facility,41.8781,-87.6298,10000
+F005,Philadelphia Simulation Facility,39.9526,-75.1652,10000

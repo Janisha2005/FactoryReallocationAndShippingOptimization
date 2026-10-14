@@ -1,0 +1,20 @@
+Column,Data Type,Missing Values,Unique Values
+Row ID,int64,0,10194
+Order ID,str,0,8549
+Order Date,datetime64[us],6064,285
+Ship Date,datetime64[us],0,1338
+Ship Mode,str,0,4
+Customer ID,int64,0,5044
+Country/Region,str,0,2
+City,str,0,542
+State/Province,str,0,59
+Postal Code,str,0,654
+Division,str,0,3
+Region,str,0,4
+Product ID,str,0,15
+Product Name,str,0,15
+Sales,float64,0,88
+Units,int64,0,14
+Gross Profit,float64,0,121
+Cost,float64,0,95
+Shipping Days,float64,6064,478
