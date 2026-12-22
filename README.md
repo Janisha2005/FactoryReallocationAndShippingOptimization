@@ -1,5 +1,14 @@
 # Factory Reallocation & Shipping Optimization Dashboard
 
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
+  <img src="https://img.shields.io/badge/Optimization-Decision_Support-168A72?style=flat-square" alt="Optimization">
+  <img src="https://img.shields.io/badge/Tests-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest">
+</p>
+
+
 A Streamlit decision-support prototype using the Nassau Candy Distributor orders dataset (10,194 order lines), simulated factory/product mappings, and approximate destination coordinates.
 
 ## Windows setup
