@@ -3,4 +3,7 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 *.pyc
-.env
+.env*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
